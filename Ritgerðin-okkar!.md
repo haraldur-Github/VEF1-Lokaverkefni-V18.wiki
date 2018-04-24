@@ -1,1 +1,0 @@
-Hér munum við gera eitthvað skemmtilegt
