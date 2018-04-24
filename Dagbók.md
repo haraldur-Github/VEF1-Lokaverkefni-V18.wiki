@@ -1,1 +1,1 @@
-24. apríl - Bjuggum til repository fyrir verkefni, 
+24. apríl - Bjuggum til repository fyrir verkefni, völdum viðfagnsefni okkar.
