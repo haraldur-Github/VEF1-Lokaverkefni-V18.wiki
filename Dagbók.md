@@ -1,1 +1,1 @@
-# 24. apríl  - Bjuggum til repository fyrir verkefni, völdum viðfagnsefni okkar sem verður League of Legends og settum allt upp í repository-inu fyrir verkefnið.
+24. apríl  - Bjuggum til repository fyrir verkefni, völdum viðfagnsefni okkar sem verður League of Legends og settum allt upp í repository-inu fyrir verkefnið.
