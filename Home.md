@@ -1,5 +1,3 @@
-Welcome to the VEF1-Lokaverkefni-V18 wiki!
-
 # Verkáætlun
 
 Við þurfum að hanna vefsíðu undir ritgerðina, vinna í dagbók og setja upp verkáætlun.
