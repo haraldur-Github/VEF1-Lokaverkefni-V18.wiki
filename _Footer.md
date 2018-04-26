@@ -1,1 +1,1 @@
-Haraldur og Sæmundur
+### Verkefni unnið af: Haraldi og Sæmundi
