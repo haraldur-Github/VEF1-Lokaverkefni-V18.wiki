@@ -14,3 +14,6 @@ Báðir aðilar eiga hluta til í vefsíðuhönnuninni.
 
 Annað:
 Haraldur mun sinna því að setja upp verkáætlun og skrifa inn í dagbókina.
+
+# Heimildaskrá
+...
