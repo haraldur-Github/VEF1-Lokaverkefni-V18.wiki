@@ -16,4 +16,4 @@ Annað:
 Haraldur mun sinna því að setja upp verkáætlun og skrifa inn í dagbókina.
 
 # Heimildaskrá
-...
+League of Legends. Sótt 26. apríl 2018, af https://en.wikipedia.org/wiki/League_of_Legends
